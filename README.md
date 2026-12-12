@@ -1,5 +1,30 @@
 # deviate-build-2026
 
+**Deviate** is a free website that walks anyone in Cook County, step by step, from a food business idea to opening day. It covers restaurants, food trucks, caterers, bakeries, home-based cottage food sellers and packaged food makers.
+
+```bash
+uv sync
+cp .env.example .env    # paste your Anthropic and Tavily keys
+uv run uvicorn deviate.app:app --reload    # open http://127.0.0.1:8000
+uv run python -m pytest                    # data checks, no keys needed
+```
+
+**The journey:** describe your idea in your own words → answer one question at a time → see how many sales a day it takes to pay yourself → walk through your steps in order.
+
+| File | What it does |
+|---|---|
+| `deviate/plan.json` | The decision tree (`questions`) and every step (`steps`): office, fee, form, local help and official source. Edit this to change either one. |
+| `deviate/app.py` | Builds each plan. Uses Claude and Tavily to re-check fees, find providers and answer questions. |
+| `deviate/static/index.html` | The whole website |
+
+**How the tree branches:** a question appears only when its `when` rule matches earlier answers. A step's `variants` work the same way, and can change its details or `skip` it.
+
+**The rule for fees:** a fee goes in `plan.json` only with a link to the official page that states it. If we can't confirm one, leave `min` and `max` as `null` and say so in the label. Update `checked` after re-checking the sources.
+
+---
+
+*The rest of this README is from the Tavily starter this project is built on.*
+
 A minimal starter repo for building AI agents with live web access via [Tavily](https://tavily.com).
 
 Every example runs the same agent two ways: without web access, then with Tavily search and extract tools wired in. The whole point is to give you a clean base you can clone, run in two minutes, and fork into whatever you're building.

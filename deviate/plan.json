@@ -1,0 +1,2571 @@
+{
+  "checked": "2026-12-12",
+  "businesses": [
+    {
+      "id": "restaurant",
+      "label": "Restaurant or cafe",
+      "hint": "A fixed place where people eat or pick up"
+    },
+    {
+      "id": "truck",
+      "label": "Food truck",
+      "hint": "Cooking or selling from a vehicle"
+    },
+    {
+      "id": "caterer",
+      "label": "Caterer",
+      "hint": "Cooking for events"
+    },
+    {
+      "id": "bakery",
+      "label": "Bakery with a storefront",
+      "hint": "Baking in a commercial space"
+    },
+    {
+      "id": "cottage",
+      "label": "Home-based food seller",
+      "hint": "Cottage food made in your own kitchen"
+    },
+    {
+      "id": "packaged",
+      "label": "Packaged food maker",
+      "hint": "Products sold to stores or restaurants"
+    }
+  ],
+  "places": [
+    {
+      "id": "chicago",
+      "label": "City of Chicago"
+    },
+    {
+      "id": "suburb",
+      "label": "A suburb not listed here"
+    },
+    {
+      "id": "evanston",
+      "label": "Evanston"
+    },
+    {
+      "id": "skokie",
+      "label": "Skokie"
+    },
+    {
+      "id": "oakpark",
+      "label": "Oak Park"
+    },
+    {
+      "id": "stickney",
+      "label": "Stickney Township"
+    },
+    {
+      "id": "unincorporated",
+      "label": "Unincorporated Cook County"
+    }
+  ],
+  "providers": {
+    "score": {
+      "name": "SCORE Chicagoland",
+      "what": "Free mentoring from experienced business owners",
+      "cost": "Free",
+      "phone": "",
+      "url": "https://www.score.org/il/chicagoland"
+    },
+    "wbdc": {
+      "name": "Women's Business Development Center, SBDC",
+      "what": "One-on-one advising, open to all entrepreneurs. 8 S. Michigan Ave., Suite 400, Chicago",
+      "cost": "Free",
+      "phone": "312-853-3477",
+      "url": "https://www.wbdc.org/en/sbdc-itc-apex"
+    },
+    "harper": {
+      "name": "Harper College SBDC",
+      "what": "Business advising by appointment. 650 E. Higgins Rd., Suite 18N, Schaumburg",
+      "cost": "Free",
+      "phone": "847-925-6520",
+      "url": "https://www.harpercollege.edu/business/sbdc"
+    },
+    "source": {
+      "name": "Cook County Small Business Source",
+      "what": "Business advising and referrals for Cook County businesses",
+      "cost": "Free",
+      "phone": "",
+      "url": "https://cookcountysmallbiz.org/business-advising"
+    },
+    "a4cb": {
+      "name": "Allies for Community Business",
+      "what": "Coaching on licensing, small business loans and kitchen space",
+      "cost": "Free coaching",
+      "phone": "",
+      "url": "https://a4cb.org"
+    },
+    "hatchery": {
+      "name": "The Hatchery Chicago",
+      "what": "Nonprofit food incubator in Garfield Park with shared and private kitchens and classes",
+      "cost": "Paid kitchen rental",
+      "phone": "",
+      "url": "https://thehatcherychicago.org/faq"
+    },
+    "mykitchens": {
+      "name": "MyKitchens",
+      "what": "Shared commercial kitchen rented monthly in 12- or 24-hour shifts",
+      "cost": "Paid kitchen rental",
+      "phone": "708-714-7151",
+      "url": "https://www.mykitchensllc.com/rates"
+    }
+  },
+  "steps": [
+    {
+      "id": "advisor",
+      "phase": "Plan",
+      "title": "Talk it through with a free advisor",
+      "why": "An advisor can test your numbers and catch expensive mistakes before you pay for anything.",
+      "office": {
+        "name": "SCORE Chicagoland or a Small Business Development Center",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.score.org/il/chicagoland"
+      },
+      "fee": {
+        "label": "Free",
+        "min": 0,
+        "max": 0
+      },
+      "form": {
+        "label": "Request a mentor",
+        "url": "https://www.score.org/il/chicagoland"
+      },
+      "bring": [
+        "A one-page description of your idea",
+        "A rough list of what you will sell and for how much"
+      ],
+      "tip": "",
+      "help": [
+        "score",
+        "wbdc",
+        "harper",
+        "source"
+      ],
+      "sources": [
+        {
+          "label": "SCORE Chicagoland",
+          "url": "https://www.score.org/il/chicagoland"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "free small business advising center",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "structure",
+      "phase": "Set up the business",
+      "title": "Choose a business structure",
+      "why": "An LLC separates your personal money from the business. You can also operate as a sole proprietor, which has no state filing.",
+      "office": {
+        "name": "Illinois Secretary of State, Business Services",
+        "address": "",
+        "phone": "217-782-6961",
+        "email": "",
+        "url": "https://www.ilsos.gov/departments/business-services/organization/llc-instructions.html"
+      },
+      "fee": {
+        "label": "$150 for an LLC, $0 as a sole proprietor",
+        "min": 0,
+        "max": 150
+      },
+      "form": {
+        "label": "Articles of Organization (LLC-5.5), online",
+        "url": "https://www.ilsos.gov/departments/business-services/organization/llc-instructions.html"
+      },
+      "bring": [],
+      "tip": "Online filings take about 10 business days. 24-hour service is $250. A payment processing fee is added.",
+      "help": [
+        "score",
+        "a4cb"
+      ],
+      "sources": [
+        {
+          "label": "Illinois Secretary of State",
+          "url": "https://www.ilsos.gov/departments/business-services/organization/llc-instructions.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "small business attorney LLC formation",
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "entity": [
+              "sole"
+            ]
+          },
+          "skip": true
+        },
+        {
+          "when": {
+            "entity": [
+              "llc"
+            ]
+          },
+          "title": "Form your LLC",
+          "why": "An LLC separates your personal money from the business.",
+          "fee": {
+            "label": "$150",
+            "min": 150,
+            "max": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "dba",
+      "phase": "Set up the business",
+      "title": "Register your business name",
+      "why": "Needed if you are a sole proprietor or partnership using a name other than your own. LLCs register extra names with the state instead.",
+      "office": {
+        "name": "Cook County Clerk, Vital Records",
+        "address": "118 N. Clark St., Chicago",
+        "phone": "",
+        "email": "",
+        "url": "https://www.cookcountyclerkil.gov/vital-records/business-notary/assumed-business-name-registration"
+      },
+      "fee": {
+        "label": "$50 if you need it, plus the cost of a newspaper notice",
+        "min": 0,
+        "max": 50
+      },
+      "form": {
+        "label": "Assumed Business Name application",
+        "url": "https://www.cookcountyclerkil.gov/vital-records/business-notary/assumed-business-name-registration"
+      },
+      "bring": [],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Cook County Clerk",
+          "url": "https://www.cookcountyclerkil.gov/vital-records/business-notary/assumed-business-name-registration"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": null,
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "entity": [
+              "llc"
+            ]
+          },
+          "skip": true
+        }
+      ]
+    },
+    {
+      "id": "ein",
+      "phase": "Set up the business",
+      "title": "Get your federal tax ID (EIN)",
+      "why": "You will usually need it to open a business bank account and hire people.",
+      "office": {
+        "name": "IRS",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+      },
+      "fee": {
+        "label": "Free",
+        "min": 0,
+        "max": 0
+      },
+      "form": {
+        "label": "Apply online",
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+      },
+      "bring": [
+        "Social Security number or ITIN"
+      ],
+      "tip": "Never pay a website for an EIN. Form your LLC first if you are having one.",
+      "help": [],
+      "sources": [
+        {
+          "label": "IRS",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "tax",
+      "phase": "Set up the business",
+      "title": "Register for Illinois sales tax",
+      "why": "Do this before your first sale or first hire.",
+      "office": {
+        "name": "Illinois Department of Revenue",
+        "address": "",
+        "phone": "217-785-3707",
+        "email": "REV.CRD@illinois.gov",
+        "url": "https://tax.illinois.gov/businesses/registration.html"
+      },
+      "fee": {
+        "label": "Free",
+        "min": 0,
+        "max": 0
+      },
+      "form": {
+        "label": "Form REG-1 on MyTax Illinois",
+        "url": "https://mytax.illinois.gov"
+      },
+      "bring": [],
+      "tip": "Online takes 1 to 2 business days. Paper takes 6 to 8 weeks.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Illinois Department of Revenue",
+          "url": "https://tax.illinois.gov/questionsandanswers/answer.286.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "small business accountant bookkeeper restaurants",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "cert-chicago",
+      "phase": "Get trained",
+      "title": "Earn a Chicago food sanitation certificate",
+      "why": "Chicago asks for this with most food license applications. A certified person must be on site while food is prepared or served.",
+      "office": {
+        "name": "Chicago Department of Public Health, approved course providers",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/enroll_in_a_foodsanitationcertificationcourse.html"
+      },
+      "fee": {
+        "label": "$52 city certificate, plus the course price",
+        "min": 52,
+        "max": 52
+      },
+      "form": {
+        "label": "Find an approved course",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/enroll_in_a_foodsanitationcertificationcourse.html"
+      },
+      "bring": [],
+      "tip": "After you pass an accredited course, apply for the city certificate at Kennedy-King College. It is mailed 4 to 6 weeks after approval, so start early. Trucks selling only pre-wrapped food may not need this.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Kennedy-King College, certificate office",
+          "url": "https://www.ccc.edu/kennedy/menu/food-sanitation-certificates-at-kennedy-king-college"
+        },
+        {
+          "label": "Chicago Department of Public Health",
+          "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/enroll_in_a_foodsanitationcertificationcourse.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "ServSafe Chicago food sanitation manager certification class",
+      "checkable": true,
+      "variants": []
+    },
+    {
+      "id": "cert-suburb",
+      "phase": "Get trained",
+      "title": "Earn a food protection manager certificate",
+      "why": "Your health department will ask for an accredited Certified Food Protection Manager certificate.",
+      "office": {
+        "name": "Illinois Extension or another accredited provider",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://extension.illinois.edu/cottage-food/food-operators"
+      },
+      "fee": {
+        "label": "Set by the course provider",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Find a course",
+        "url": "https://extension.illinois.edu/cottage-food/food-operators"
+      },
+      "bring": [],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Illinois Extension",
+          "url": "https://extension.illinois.edu/cottage-food/food-operators"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage"
+      ],
+      "places": [
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "ServSafe food protection manager certification class",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "zoning-chicago",
+      "phase": "Find your kitchen",
+      "title": "Check zoning before you sign a lease",
+      "why": "The city must approve your address for food use before it issues the license.",
+      "office": {
+        "name": "Chicago Small Business Center (BACP)",
+        "address": "City Hall, 121 N. LaSalle St., Room 800, Chicago 60602",
+        "phone": "312-744-6249",
+        "email": "businesslicense@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/visitus.html"
+      },
+      "fee": {
+        "label": "Ask the Small Business Center",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Zoning review information",
+        "url": "https://www.chicago.gov/city/en/depts/bacp/supp_info/zoning.html"
+      },
+      "bring": [
+        "The exact address",
+        "The floor plan and square footage"
+      ],
+      "tip": "",
+      "help": [
+        "a4cb",
+        "score"
+      ],
+      "sources": [
+        {
+          "label": "City of Chicago",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/restaurantscafesgrocerystoresandmarkets.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "bakery"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "restaurant space commercial real estate broker",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "zoning-suburb",
+      "phase": "Find your kitchen",
+      "title": "Check zoning before you sign a lease",
+      "why": "Each town decides where food businesses can open, and many review building plans first.",
+      "office": {
+        "name": "Your village or city hall",
+        "address": "Ask for the business license and health desks",
+        "phone": "",
+        "email": "",
+        "url": ""
+      },
+      "fee": {
+        "label": "Varies by town",
+        "min": null,
+        "max": null
+      },
+      "form": null,
+      "bring": [
+        "The exact address",
+        "The floor plan and square footage"
+      ],
+      "tip": "",
+      "help": [
+        "harper",
+        "score"
+      ],
+      "sources": [
+        {
+          "label": "Cook County Department of Public Health",
+          "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "bakery"
+      ],
+      "places": [
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "restaurant space commercial real estate broker",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "kitchen",
+      "phase": "Find your kitchen",
+      "title": "Line up a licensed kitchen",
+      "why": "Food for this business cannot be made in a home kitchen. Renting time in a shared kitchen is usually the cheapest way to start.",
+      "office": {
+        "name": "A shared kitchen, or your own commercial space",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": ""
+      },
+      "fee": {
+        "label": "Rent varies by kitchen",
+        "min": null,
+        "max": null
+      },
+      "form": null,
+      "bring": [
+        "Ask for a signed letter of intent. Chicago needs one dated within 30 days."
+      ],
+      "tip": "",
+      "help": [
+        "hatchery",
+        "mykitchens"
+      ],
+      "sources": [
+        {
+          "label": "City of Chicago, Shared Kitchens",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/sharedkitchen.html"
+        }
+      ],
+      "businesses": [
+        "truck",
+        "caterer",
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "shared commercial kitchen commissary rental",
+      "checkable": false,
+      "variants": [
+        {
+          "when": {
+            "kitchen": [
+              "own"
+            ]
+          },
+          "title": "Find a commercial space",
+          "why": "You need a space that can be licensed as a commercial kitchen.",
+          "tip": "Confirm the zoning allows food production before you sign a lease.",
+          "bring": [
+            "The exact address",
+            "The floor plan and square footage"
+          ],
+          "find": "restaurant space commercial real estate broker",
+          "office": {
+            "name": "Your own commercial space",
+            "address": "",
+            "phone": "",
+            "email": "",
+            "url": ""
+          },
+          "help": []
+        }
+      ]
+    },
+    {
+      "id": "retail-chicago",
+      "phase": "Get licensed",
+      "title": "Apply for a Retail Food Establishment license",
+      "why": "This is the main license for any fixed place that prepares or serves food in Chicago. It lasts two years.",
+      "office": {
+        "name": "Chicago Small Business Center (BACP)",
+        "address": "City Hall, 121 N. LaSalle St., Room 800, Chicago 60602",
+        "phone": "312-744-6249",
+        "email": "businesslicense@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/visitus.html"
+      },
+      "fee": {
+        "label": "$660 to $1,650, by square footage",
+        "min": 660,
+        "max": 1650
+      },
+      "form": {
+        "label": "Apply online",
+        "url": "https://webapps1.chicago.gov/AccountServices/login.jsp"
+      },
+      "bring": [
+        "Lease or proof of ownership",
+        "Food sanitation certificate, or proof you enrolled",
+        "Business identity documents"
+      ],
+      "tip": "Up to 1,000 sq ft is $660, up to 2,500 is $940, up to 4,500 is $1,110, up to 10,000 is $1,320. Any debt you owe the city must be resolved first.",
+      "help": [
+        "a4cb"
+      ],
+      "sources": [
+        {
+          "label": "City of Chicago",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/restaurantscafesgrocerystoresandmarkets.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "bakery"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "size": [
+              "s1"
+            ]
+          },
+          "fee": {
+            "label": "$660 for two years",
+            "min": 660,
+            "max": 660
+          }
+        },
+        {
+          "when": {
+            "size": [
+              "s2"
+            ]
+          },
+          "fee": {
+            "label": "$940 for two years",
+            "min": 940,
+            "max": 940
+          }
+        },
+        {
+          "when": {
+            "size": [
+              "s3"
+            ]
+          },
+          "fee": {
+            "label": "$1,110 for two years",
+            "min": 1110,
+            "max": 1110
+          }
+        },
+        {
+          "when": {
+            "size": [
+              "s4"
+            ]
+          },
+          "fee": {
+            "label": "$1,320 for two years",
+            "min": 1320,
+            "max": 1320
+          }
+        },
+        {
+          "when": {
+            "size": [
+              "s5"
+            ]
+          },
+          "fee": {
+            "label": "$1,650 for two years",
+            "min": 1650,
+            "max": 1650
+          }
+        }
+      ]
+    },
+    {
+      "id": "truck-chicago",
+      "phase": "Get licensed",
+      "title": "Apply for a food truck license",
+      "why": "Cooking on the truck needs a Mobile Food Preparer license. Selling only pre-wrapped food needs a Mobile Food Dispenser license.",
+      "office": {
+        "name": "Chicago Small Business Center (BACP)",
+        "address": "City Hall, 121 N. LaSalle St., Room 800, Chicago 60602",
+        "phone": "312-744-6249",
+        "email": "businesslicense@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/visitus.html"
+      },
+      "fee": {
+        "label": "$700 pre-wrapped food, $1,000 cooking on board",
+        "min": 700,
+        "max": 1000
+      },
+      "form": {
+        "label": "Apply online",
+        "url": "https://webapps1.chicago.gov/AccountServices/login.jsp"
+      },
+      "bring": [
+        "Certificate of insurance, at least $350,000",
+        "Letter from your commissary dated within 30 days",
+        "Vehicle registration and insurance",
+        "Name of your GPS provider"
+      ],
+      "tip": "Ask for the free truck assessment by health and fire inspectors before you pay for changes to the truck.",
+      "help": [
+        "a4cb"
+      ],
+      "sources": [
+        {
+          "label": "City of Chicago",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/foodtrucks.html"
+        }
+      ],
+      "businesses": [
+        "truck"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "food truck builder outfitter",
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "cook": [
+              "yes"
+            ]
+          },
+          "title": "Apply for a Mobile Food Preparer license",
+          "why": "This is the license for cooking on the truck.",
+          "fee": {
+            "label": "$1,000",
+            "min": 1000,
+            "max": 1000
+          }
+        },
+        {
+          "when": {
+            "cook": [
+              "no"
+            ]
+          },
+          "title": "Apply for a Mobile Food Dispenser license",
+          "why": "This is the license for selling food that was made and wrapped elsewhere.",
+          "fee": {
+            "label": "$700",
+            "min": 700,
+            "max": 700
+          }
+        }
+      ]
+    },
+    {
+      "id": "truck-kitchen-chicago",
+      "phase": "Get licensed",
+      "title": "Add a Shared Kitchen User license",
+      "why": "Chicago food trucks must prepare and store food in a licensed building, not at home.",
+      "office": {
+        "name": "Chicago Small Business Center (BACP)",
+        "address": "City Hall, 121 N. LaSalle St., Room 800, Chicago 60602",
+        "phone": "312-744-6249",
+        "email": "businesslicense@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/visitus.html"
+      },
+      "fee": {
+        "label": "$330 for two years, or $75 for 90 days",
+        "min": 75,
+        "max": 330
+      },
+      "form": {
+        "label": "Apply online",
+        "url": "https://webapps1.chicago.gov/AccountServices/login.jsp"
+      },
+      "bring": [
+        "Letter of intent from the kitchen",
+        "Kitchen layout drawing",
+        "Full menu"
+      ],
+      "tip": "",
+      "help": [
+        "hatchery"
+      ],
+      "sources": [
+        {
+          "label": "City of Chicago",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/sharedkitchen.html"
+        }
+      ],
+      "businesses": [
+        "truck"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": []
+    },
+    {
+      "id": "truck-fire-chicago",
+      "phase": "Get licensed",
+      "title": "Get a Fire Safety Permit",
+      "why": "Required if the truck has a generator, propane or natural gas, a type II hood, or a fire suppression system.",
+      "office": {
+        "name": "Chicago Fire Department",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.chicago.gov/city/en/depts/cfd/provdrs/prevent/svcs/mobile-food-vehicle-certifications.html"
+      },
+      "fee": {
+        "label": "$100 permit, plus $150 if you have a suppression system",
+        "min": 0,
+        "max": 250
+      },
+      "form": {
+        "label": "Fire Department vehicle certification",
+        "url": "https://www.chicago.gov/city/en/depts/cfd/provdrs/prevent/svcs/mobile-food-vehicle-certifications.html"
+      },
+      "bring": [],
+      "tip": "You must attend a fire safety class and pass a vehicle inspection.",
+      "help": [],
+      "sources": [
+        {
+          "label": "City of Chicago",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/foodtrucks.html"
+        }
+      ],
+      "businesses": [
+        "truck"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "food truck fire suppression system installation",
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "gas": [
+              "no"
+            ]
+          },
+          "skip": true
+        },
+        {
+          "when": {
+            "gas": [
+              "yes"
+            ]
+          },
+          "fee": {
+            "label": "$100 permit, plus $150 if you have a suppression system",
+            "min": 100,
+            "max": 250
+          }
+        }
+      ]
+    },
+    {
+      "id": "caterer-chicago",
+      "phase": "Get licensed",
+      "title": "Get the right food license for your kitchen",
+      "why": "Renting a shared kitchen needs a Shared Kitchen User license. Running your own kitchen needs a Retail Food Establishment license.",
+      "office": {
+        "name": "Chicago Small Business Center (BACP)",
+        "address": "City Hall, 121 N. LaSalle St., Room 800, Chicago 60602",
+        "phone": "312-744-6249",
+        "email": "businesslicense@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/visitus.html"
+      },
+      "fee": {
+        "label": "$75 to $330 shared kitchen, $660 to $1,650 your own",
+        "min": 75,
+        "max": 1650
+      },
+      "form": {
+        "label": "Apply online",
+        "url": "https://webapps1.chicago.gov/AccountServices/login.jsp"
+      },
+      "bring": [
+        "Letter of intent from the kitchen, or your lease",
+        "Kitchen layout drawing",
+        "Full menu",
+        "Food sanitation certificate"
+      ],
+      "tip": "Serving alcohol needs a separate caterer's liquor license.",
+      "help": [
+        "hatchery",
+        "a4cb"
+      ],
+      "sources": [
+        {
+          "label": "City of Chicago, Shared Kitchens",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/sharedkitchen.html"
+        },
+        {
+          "label": "City of Chicago, Retail Food",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/restaurantscafesgrocerystoresandmarkets.html"
+        }
+      ],
+      "businesses": [
+        "caterer"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "kitchen": [
+              "shared"
+            ]
+          },
+          "title": "Apply for a Shared Kitchen User license",
+          "why": "Everyone who cooks in a shared kitchen needs this license.",
+          "fee": {
+            "label": "$330 for two years, or $75 for 90 days",
+            "min": 75,
+            "max": 330
+          }
+        },
+        {
+          "when": {
+            "kitchen": [
+              "own"
+            ]
+          },
+          "title": "Apply for a Retail Food Establishment license",
+          "why": "This is the license for running your own commercial kitchen.",
+          "fee": {
+            "label": "$660 to $1,650, by square footage",
+            "min": 660,
+            "max": 1650
+          }
+        }
+      ]
+    },
+    {
+      "id": "packaged-chicago",
+      "phase": "Get licensed",
+      "title": "Get your city license to sell wholesale",
+      "why": "Renting a shared kitchen needs a Shared Kitchen User license with a wholesale designation. Your own facility needs a Wholesale Food Establishment license.",
+      "office": {
+        "name": "Chicago Small Business Center (BACP)",
+        "address": "City Hall, 121 N. LaSalle St., Room 800, Chicago 60602",
+        "phone": "312-744-6249",
+        "email": "businesslicense@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/visitus.html"
+      },
+      "fee": {
+        "label": "$330 shared kitchen, $1,320 your own facility",
+        "min": 330,
+        "max": 1320
+      },
+      "form": {
+        "label": "Apply online",
+        "url": "https://webapps1.chicago.gov/AccountServices/login.jsp"
+      },
+      "bring": [
+        "State inspection report",
+        "Lease or letter of intent from the kitchen",
+        "Business identity documents"
+      ],
+      "tip": "You can apply to the city and the state at the same time.",
+      "help": [
+        "hatchery",
+        "a4cb"
+      ],
+      "sources": [
+        {
+          "label": "City of Chicago, Wholesale Food",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/wholesalefood.html"
+        },
+        {
+          "label": "City of Chicago, Shared Kitchens",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/sharedkitchen.html"
+        }
+      ],
+      "businesses": [
+        "packaged"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "kitchen": [
+              "shared"
+            ]
+          },
+          "title": "Apply for a Shared Kitchen User license",
+          "why": "Ask for the wholesale designation, which lets you sell to stores and restaurants.",
+          "fee": {
+            "label": "$330 for two years",
+            "min": 330,
+            "max": 330
+          }
+        },
+        {
+          "when": {
+            "kitchen": [
+              "own"
+            ]
+          },
+          "title": "Apply for a Wholesale Food Establishment license",
+          "why": "This is the city license for making food in your own facility and selling it to other businesses.",
+          "fee": {
+            "label": "$1,320 for two years",
+            "min": 1320,
+            "max": 1320
+          }
+        }
+      ]
+    },
+    {
+      "id": "state-permit",
+      "phase": "Get licensed",
+      "title": "Get your state manufactured food permit",
+      "why": "Since July 1, 2026, every business that makes food to sell to stores or restaurants needs a state permit and inspection.",
+      "office": {
+        "name": "Illinois Department of Public Health, Manufactured Food",
+        "address": "",
+        "phone": "",
+        "email": "DPH.MfgFood@illinois.gov",
+        "url": "https://dph.illinois.gov/topics-services/food-safety/manufactured-food.html"
+      },
+      "fee": {
+        "label": "$550 to $900 shared kitchen, $950 to $1,300 your own facility",
+        "min": 550,
+        "max": 1300
+      },
+      "form": {
+        "label": "Shared Kitchen User application (PDF)",
+        "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/food-safety/manufactured-food/shared-kitchen-user-application.pdf"
+      },
+      "bring": [
+        "Floor plan",
+        "Product labels",
+        "Pre-inspection questionnaire",
+        "Shared kitchen agreement, if you rent"
+      ],
+      "tip": "Apply at least 45 days before you plan to start. The higher prices are for juice, seafood or acidified foods such as hot sauce and pickles. Shellfish costs more. The kitchen you rent must hold a state permit too. Fees are not refundable.",
+      "help": [
+        "hatchery"
+      ],
+      "sources": [
+        {
+          "label": "Shared Kitchen User application",
+          "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/food-safety/manufactured-food/shared-kitchen-user-application.pdf"
+        },
+        {
+          "label": "Processing plant application",
+          "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/food-safety/manufactured-food/food-processing-plant-or-food-application.pdf"
+        }
+      ],
+      "businesses": [
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": [
+        {
+          "when": {
+            "kitchen": [
+              "shared"
+            ]
+          },
+          "fee": {
+            "label": "$550, or $900 for juice, seafood or acidified foods",
+            "min": 550,
+            "max": 900
+          }
+        },
+        {
+          "when": {
+            "kitchen": [
+              "own"
+            ]
+          },
+          "fee": {
+            "label": "$950, or $1,300 for juice, seafood or acidified foods",
+            "min": 950,
+            "max": 1300
+          },
+          "form": {
+            "label": "Processing plant application (PDF)",
+            "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/forms/topics-services/food-safety/manufactured-food/food-processing-plant-or-food-application.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cottage-chicago",
+      "phase": "Get licensed",
+      "title": "Register your home kitchen with the city",
+      "why": "Registration lets you sell home-made food directly to customers. You cannot sell to stores or restaurants. Renew every year.",
+      "office": {
+        "name": "Chicago Department of Public Health, Food Protection",
+        "address": "2133 W. Lexington St., 2nd floor, Chicago 60612",
+        "phone": "312-746-8030",
+        "email": "cottagefood@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/register_a_cottagefoodoperation.html"
+      },
+      "fee": {
+        "label": "Shown on the application. State law caps it at $50.",
+        "min": 0,
+        "max": 50
+      },
+      "form": {
+        "label": "Cottage Food registration",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/register_a_cottagefoodoperation.html"
+      },
+      "bring": [
+        "Registration application",
+        "Home self-certification checklist",
+        "Food protection manager certificate",
+        "Full product list",
+        "A label for each product category"
+      ],
+      "tip": "Allow 6 to 8 weeks. Fermented and acidified foods also need a safety plan.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Chicago Department of Public Health",
+          "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/register_a_cottagefoodoperation.html"
+        },
+        {
+          "label": "Illinois Extension",
+          "url": "https://extension.illinois.edu/cottage-food/food-operators"
+        }
+      ],
+      "businesses": [
+        "cottage"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "cottage-county",
+      "phase": "Get licensed",
+      "title": "Register your home kitchen with the county",
+      "why": "Registration lets you sell home-made food directly to customers. You cannot sell to stores or restaurants. Renew every year.",
+      "office": {
+        "name": "Cook County Department of Public Health, Environmental Health",
+        "address": "10220 S. 76th Ave., Room 250, Bridgeview 60455",
+        "phone": "708-836-8600",
+        "email": "",
+        "url": "https://cookcountypublichealth.org/contact-us"
+      },
+      "fee": {
+        "label": "Free",
+        "min": 0,
+        "max": 0
+      },
+      "form": {
+        "label": "Cottage Food application (Word)",
+        "url": "https://cookcountypublichealth.org/wp-content/uploads/2026/05/New-Cottage-Food-Application.docx"
+      },
+      "bring": [
+        "Food protection manager certificate",
+        "Full product list",
+        "A label for each product category"
+      ],
+      "tip": "Your town may limit pickups, signs or parking at your home. Call village hall first.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Cook County Department of Public Health",
+          "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+        }
+      ],
+      "businesses": [
+        "cottage"
+      ],
+      "places": [
+        "suburb",
+        "unincorporated"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "cottage-evanston",
+      "phase": "Get licensed",
+      "title": "Register your home kitchen with your local health department",
+      "why": "This community runs its own health department, so you register there, not with the county. You cannot sell to stores or restaurants. Renew every year.",
+      "office": {
+        "name": "Evanston Health Department",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.cityofevanston.org/residents/permits-licenses/food-establishment-license-application"
+      },
+      "fee": {
+        "label": "Ask the office. State law caps it at $50.",
+        "min": 0,
+        "max": 50
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://www.cityofevanston.org/residents/permits-licenses/food-establishment-license-application"
+      },
+      "bring": [
+        "Food protection manager certificate",
+        "Full product list",
+        "A label for each product category"
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Evanston Health Department",
+          "url": "https://www.cityofevanston.org/residents/permits-licenses/food-establishment-license-application"
+        },
+        {
+          "label": "Illinois Extension",
+          "url": "https://extension.illinois.edu/cottage-food/food-operators"
+        }
+      ],
+      "businesses": [
+        "cottage"
+      ],
+      "places": [
+        "evanston"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "food-evanston",
+      "phase": "Get licensed",
+      "title": "Apply for your local food license",
+      "why": "This community runs its own health department, which licenses and inspects food businesses.",
+      "office": {
+        "name": "Evanston Health Department",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.cityofevanston.org/residents/permits-licenses/food-establishment-license-application"
+      },
+      "fee": {
+        "label": "Ask the office for the current fee",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://www.cityofevanston.org/residents/permits-licenses/food-establishment-license-application"
+      },
+      "bring": [
+        "Menu",
+        "Floor plan or truck layout",
+        "Food protection manager certificate"
+      ],
+      "tip": "Evanston says caterers who only serve private events are not licensed by the city. Call to confirm if that is you.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Evanston Health Department",
+          "url": "https://www.cityofevanston.org/residents/permits-licenses/food-establishment-license-application"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery"
+      ],
+      "places": [
+        "evanston"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "cottage-skokie",
+      "phase": "Get licensed",
+      "title": "Register your home kitchen with your local health department",
+      "why": "This community runs its own health department, so you register there, not with the county. You cannot sell to stores or restaurants. Renew every year.",
+      "office": {
+        "name": "Skokie Health and Human Services, Environmental Health",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.skokie.org/1518/Restaurants"
+      },
+      "fee": {
+        "label": "Ask the office. State law caps it at $50.",
+        "min": 0,
+        "max": 50
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://www.skokie.org/1521/Cottage-Food-Operations"
+      },
+      "bring": [
+        "Food protection manager certificate",
+        "Full product list",
+        "A label for each product category"
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Skokie Health and Human Services, Environmental Health",
+          "url": "https://www.skokie.org/1521/Cottage-Food-Operations"
+        },
+        {
+          "label": "Illinois Extension",
+          "url": "https://extension.illinois.edu/cottage-food/food-operators"
+        }
+      ],
+      "businesses": [
+        "cottage"
+      ],
+      "places": [
+        "skokie"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "food-skokie",
+      "phase": "Get licensed",
+      "title": "Apply for your local food license",
+      "why": "This community runs its own health department, which licenses and inspects food businesses.",
+      "office": {
+        "name": "Skokie Health and Human Services, Environmental Health",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.skokie.org/1518/Restaurants"
+      },
+      "fee": {
+        "label": "Ask the office for the current fee",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://www.skokie.org/1518/Restaurants"
+      },
+      "bring": [
+        "Menu",
+        "Floor plan or truck layout",
+        "Food protection manager certificate"
+      ],
+      "tip": "Skokie reviews construction plans before you build. Ask about this before you sign a lease.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Skokie Health and Human Services, Environmental Health",
+          "url": "https://www.skokie.org/1518/Restaurants"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery"
+      ],
+      "places": [
+        "skokie"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "cottage-oakpark",
+      "phase": "Get licensed",
+      "title": "Register your home kitchen with your local health department",
+      "why": "This community runs its own health department, so you register there, not with the county. You cannot sell to stores or restaurants. Renew every year.",
+      "office": {
+        "name": "Oak Park Department of Public Health",
+        "address": "123 Madison St., Oak Park 60302",
+        "phone": "708-358-5480",
+        "email": "health@oak-park.us",
+        "url": "https://www.oak-park.us/Public-Safety/Public-Health/Environmental-Health"
+      },
+      "fee": {
+        "label": "Ask the office. State law caps it at $50.",
+        "min": 0,
+        "max": 50
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://www.oak-park.us/Public-Safety/Public-Health/Environmental-Health"
+      },
+      "bring": [
+        "Food protection manager certificate",
+        "Full product list",
+        "A label for each product category"
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Oak Park Department of Public Health",
+          "url": "https://www.oak-park.us/Public-Safety/Public-Health/Environmental-Health"
+        },
+        {
+          "label": "Illinois Extension",
+          "url": "https://extension.illinois.edu/cottage-food/food-operators"
+        }
+      ],
+      "businesses": [
+        "cottage"
+      ],
+      "places": [
+        "oakpark"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "food-oakpark",
+      "phase": "Get licensed",
+      "title": "Apply for your local food license",
+      "why": "This community runs its own health department, which licenses and inspects food businesses.",
+      "office": {
+        "name": "Oak Park Department of Public Health",
+        "address": "123 Madison St., Oak Park 60302",
+        "phone": "708-358-5480",
+        "email": "health@oak-park.us",
+        "url": "https://www.oak-park.us/Public-Safety/Public-Health/Environmental-Health"
+      },
+      "fee": {
+        "label": "Ask the office for the current fee",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://www.oak-park.us/Public-Safety/Public-Health/Environmental-Health"
+      },
+      "bring": [
+        "Menu",
+        "Floor plan or truck layout",
+        "Food protection manager certificate"
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Oak Park Department of Public Health",
+          "url": "https://www.oak-park.us/Public-Safety/Public-Health/Environmental-Health"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery"
+      ],
+      "places": [
+        "oakpark"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "cottage-stickney",
+      "phase": "Get licensed",
+      "title": "Register your home kitchen with your local health department",
+      "why": "This community runs its own health department, so you register there, not with the county. You cannot sell to stores or restaurants. Renew every year.",
+      "office": {
+        "name": "Stickney Public Health District",
+        "address": "",
+        "phone": "708-424-9200, ext. 123",
+        "email": "",
+        "url": "https://stickneypublichealthdistrict.org/environmental.html"
+      },
+      "fee": {
+        "label": "Ask the office. State law caps it at $50.",
+        "min": 0,
+        "max": 50
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://stickneypublichealthdistrict.org/environmental.html"
+      },
+      "bring": [
+        "Food protection manager certificate",
+        "Full product list",
+        "A label for each product category"
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Stickney Public Health District",
+          "url": "https://stickneypublichealthdistrict.org/environmental.html"
+        },
+        {
+          "label": "Illinois Extension",
+          "url": "https://extension.illinois.edu/cottage-food/food-operators"
+        }
+      ],
+      "businesses": [
+        "cottage"
+      ],
+      "places": [
+        "stickney"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "food-stickney",
+      "phase": "Get licensed",
+      "title": "Apply for your local food license",
+      "why": "This community runs its own health department, which licenses and inspects food businesses.",
+      "office": {
+        "name": "Stickney Public Health District",
+        "address": "",
+        "phone": "708-424-9200, ext. 123",
+        "email": "",
+        "url": "https://stickneypublichealthdistrict.org/environmental.html"
+      },
+      "fee": {
+        "label": "Ask the office for the current fee",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Local food licensing page",
+        "url": "https://stickneypublichealthdistrict.org/environmental.html"
+      },
+      "bring": [
+        "Menu",
+        "Floor plan or truck layout",
+        "Food protection manager certificate"
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Stickney Public Health District",
+          "url": "https://stickneypublichealthdistrict.org/environmental.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery"
+      ],
+      "places": [
+        "stickney"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "food-suburb",
+      "phase": "Get licensed",
+      "title": "Apply for your town's food and business licenses",
+      "why": "In most suburbs your town issues the license. The county health department says to contact your local health official.",
+      "office": {
+        "name": "Your village or city hall",
+        "address": "Ask for the business license and health desks",
+        "phone": "",
+        "email": "",
+        "url": ""
+      },
+      "fee": {
+        "label": "Varies by town",
+        "min": null,
+        "max": null
+      },
+      "form": null,
+      "bring": [
+        "Menu",
+        "Floor plan or truck layout",
+        "Food protection manager certificate"
+      ],
+      "tip": "Food trucks often need a license in every town they serve. Ask each one.",
+      "help": [
+        "harper"
+      ],
+      "sources": [
+        {
+          "label": "Cook County Department of Public Health",
+          "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery"
+      ],
+      "places": [
+        "suburb"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "plan-review-county",
+      "phase": "Get licensed",
+      "title": "Send your plans to the county for review",
+      "why": "The county reviews your kitchen plans before it licenses the space.",
+      "office": {
+        "name": "Cook County Department of Public Health, Environmental Health",
+        "address": "10220 S. 76th Ave., Room 250, Bridgeview 60455",
+        "phone": "708-836-8600",
+        "email": "",
+        "url": "https://cookcountypublichealth.org/contact-us"
+      },
+      "fee": {
+        "label": "$300",
+        "min": 300,
+        "max": 300
+      },
+      "form": {
+        "label": "Retail food applications",
+        "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+      },
+      "bring": [
+        "Kitchen plans",
+        "Check or money order. No cash."
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Cook County Department of Public Health",
+          "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "bakery",
+        "caterer"
+      ],
+      "places": [
+        "unincorporated"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": []
+    },
+    {
+      "id": "food-county",
+      "phase": "Get licensed",
+      "title": "Apply for a county retail food license",
+      "why": "The county licenses food businesses directly in unincorporated areas. Renew every year.",
+      "office": {
+        "name": "Cook County Department of Public Health, Environmental Health",
+        "address": "10220 S. 76th Ave., Room 250, Bridgeview 60455",
+        "phone": "708-836-8600",
+        "email": "",
+        "url": "https://cookcountypublichealth.org/contact-us"
+      },
+      "fee": {
+        "label": "$75 to $600 a year, by seats or square footage",
+        "min": 75,
+        "max": 600
+      },
+      "form": {
+        "label": "Retail food license application",
+        "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+      },
+      "bring": [
+        "Menu",
+        "Check or money order. No cash."
+      ],
+      "tip": "The fee includes inspections. 1 to 25 seats is $150.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Cook County Department of Public Health",
+          "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "bakery",
+        "caterer"
+      ],
+      "places": [
+        "unincorporated"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": []
+    },
+    {
+      "id": "truck-county",
+      "phase": "Get licensed",
+      "title": "Apply for a county mobile food license",
+      "why": "This covers unincorporated areas only. Towns you visit may need their own license.",
+      "office": {
+        "name": "Cook County Department of Public Health, Environmental Health",
+        "address": "10220 S. 76th Ave., Room 250, Bridgeview 60455",
+        "phone": "708-836-8600",
+        "email": "",
+        "url": "https://cookcountypublichealth.org/contact-us"
+      },
+      "fee": {
+        "label": "$125",
+        "min": 125,
+        "max": 125
+      },
+      "form": {
+        "label": "Retail food applications",
+        "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+      },
+      "bring": [
+        "Menu",
+        "Truck layout",
+        "Check or money order. No cash."
+      ],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Cook County Department of Public Health",
+          "url": "https://cookcountypublichealth.org/contact-us/permits-and-licenses/retail-food-establishment-application"
+        }
+      ],
+      "businesses": [
+        "truck"
+      ],
+      "places": [
+        "unincorporated"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": []
+    },
+    {
+      "id": "gbl-county",
+      "phase": "Get licensed",
+      "title": "Check if you need a county business license",
+      "why": "Businesses in unincorporated Cook County need one unless another county license already covers them.",
+      "office": {
+        "name": "Cook County Department of Revenue",
+        "address": "118 N. Clark St., Room 1160, Chicago 60602",
+        "phone": "312-603-6961",
+        "email": "CCGBL@cookcountyil.gov",
+        "url": "https://www.cookcountyil.gov/service/general-business-license"
+      },
+      "fee": {
+        "label": "$40 for two years, if it applies",
+        "min": 0,
+        "max": 40
+      },
+      "form": {
+        "label": "License portal",
+        "url": "https://revenue.cookcountyil.gov/LicensePortal"
+      },
+      "bring": [],
+      "tip": "The current license period ends February 28, 2027, so ask whether to wait for the next one.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Cook County Department of Revenue",
+          "url": "https://www.cookcountyil.gov/service/general-business-license"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "unincorporated"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": true,
+      "variants": []
+    },
+    {
+      "id": "packaged-local",
+      "phase": "Get licensed",
+      "title": "Ask your town about a business license",
+      "why": "The state permits your food production. Your town may still need a business license and zoning approval.",
+      "office": {
+        "name": "Your village or city hall",
+        "address": "Ask for the business license and health desks",
+        "phone": "",
+        "email": "",
+        "url": ""
+      },
+      "fee": {
+        "label": "Varies by town",
+        "min": null,
+        "max": null
+      },
+      "form": null,
+      "bring": [],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Illinois Department of Public Health",
+          "url": "https://dph.illinois.gov/topics-services/food-safety/manufactured-food.html"
+        }
+      ],
+      "businesses": [
+        "packaged"
+      ],
+      "places": [
+        "suburb",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "restaurant food business license consultant or attorney",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "labels-home",
+      "phase": "Get ready to open",
+      "title": "Make your labels and home-kitchen sign",
+      "why": "Every product must be pre-packaged and labeled. Customers must also see a notice that it was made in a home kitchen.",
+      "office": {
+        "name": "Your health department reviews these with your registration",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": ""
+      },
+      "fee": {
+        "label": "Printing costs only",
+        "min": 0,
+        "max": 0
+      },
+      "form": {
+        "label": "Label rules",
+        "url": "https://extension.illinois.edu/cottage-food/labeling"
+      },
+      "bring": [
+        "Your registration number on each label",
+        "A sign at least 8 by 10 inches for your stall"
+      ],
+      "tip": "You can ship within Illinois in tamper-evident packaging, but never across state lines.",
+      "help": [],
+      "sources": [
+        {
+          "label": "Cook County cottage food application",
+          "url": "https://cookcountypublichealth.org/wp-content/uploads/2026/05/New-Cottage-Food-Application.docx"
+        }
+      ],
+      "businesses": [
+        "cottage"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "food label printing",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "labels-packaged",
+      "phase": "Get ready to open",
+      "title": "Check your product labels",
+      "why": "The state reviews your labels with the permit. Selling outside Illinois also brings in the FDA.",
+      "office": {
+        "name": "Illinois Department of Public Health, Manufactured Food",
+        "address": "",
+        "phone": "",
+        "email": "DPH.MfgFood@illinois.gov",
+        "url": "https://dph.illinois.gov/topics-services/food-safety/manufactured-food.html"
+      },
+      "fee": {
+        "label": "Reviewed with your state permit",
+        "min": 0,
+        "max": 0
+      },
+      "form": {
+        "label": "State manufactured food guide",
+        "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/food-safety/manufactured-food/manufactured-food-guide-052026.pdf"
+      },
+      "bring": [],
+      "tip": "Products with meat or poultry fall under the state or federal agriculture department instead.",
+      "help": [
+        "hatchery"
+      ],
+      "sources": [
+        {
+          "label": "Illinois Department of Public Health",
+          "url": "https://dph.illinois.gov/topics-services/food-safety/manufactured-food.html"
+        }
+      ],
+      "businesses": [
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": "food label design nutrition facts printing",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "inspect-chicago",
+      "phase": "Get ready to open",
+      "title": "Pass your health inspection",
+      "why": "The city issues your license only after the health department signs off.",
+      "office": {
+        "name": "Chicago Department of Public Health, Food Protection",
+        "address": "2133 W. Lexington St., 2nd floor, Chicago 60612",
+        "phone": "312-746-8030",
+        "email": "food@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety.html"
+      },
+      "fee": {
+        "label": "No separate fee listed",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Email to request an inspection",
+        "url": "mailto:food@cityofchicago.org"
+      },
+      "bring": [],
+      "tip": "Request it after you pay for the license.",
+      "help": [],
+      "sources": [
+        {
+          "label": "City of Chicago",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/restaurantscafesgrocerystoresandmarkets.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "bakery"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "inspect-truck-chicago",
+      "phase": "Get ready to open",
+      "title": "Pass your truck inspection",
+      "why": "After you pay for the license, the health department inspects the finished truck. Then you get your decal.",
+      "office": {
+        "name": "Chicago Department of Public Health, Food Protection",
+        "address": "2133 W. Lexington St., 2nd floor, Chicago 60612",
+        "phone": "312-746-8030",
+        "email": "food@cityofchicago.org",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety.html"
+      },
+      "fee": {
+        "label": "No separate fee listed",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Email to request an inspection",
+        "url": "mailto:food@cityofchicago.org"
+      },
+      "bring": [],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "City of Chicago",
+          "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/foodtrucks.html"
+        }
+      ],
+      "businesses": [
+        "truck"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "handlers",
+      "phase": "Get ready to open",
+      "title": "Train your staff to handle food",
+      "why": "In Chicago, anyone working with unpackaged food needs food handler training or a sanitation certificate.",
+      "office": {
+        "name": "Approved training providers",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/enroll_in_a_foodsanitationcertificationcourse.html"
+      },
+      "fee": {
+        "label": "Set by the training provider",
+        "min": null,
+        "max": null
+      },
+      "form": {
+        "label": "Training information",
+        "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/enroll_in_a_foodsanitationcertificationcourse.html"
+      },
+      "bring": [],
+      "tip": "",
+      "help": [],
+      "sources": [
+        {
+          "label": "Chicago Department of Public Health",
+          "url": "https://www.chicago.gov/city/en/depts/cdph/provdrs/food_safety/svcs/enroll_in_a_foodsanitationcertificationcourse.html"
+        }
+      ],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery"
+      ],
+      "places": [
+        "chicago"
+      ],
+      "find": "food handler training class",
+      "checkable": false,
+      "variants": []
+    },
+    {
+      "id": "open",
+      "phase": "Open",
+      "title": "Opening day",
+      "why": "Before your first sale, check that every approval above is in your hands, not just applied for.",
+      "office": {
+        "name": "You",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "url": ""
+      },
+      "fee": {
+        "label": "Free",
+        "min": 0,
+        "max": 0
+      },
+      "form": null,
+      "bring": [
+        "License or registration, posted or ready to show",
+        "Food manager certificate",
+        "Sales tax registration"
+      ],
+      "tip": "",
+      "help": [
+        "score"
+      ],
+      "sources": [],
+      "businesses": [
+        "restaurant",
+        "truck",
+        "caterer",
+        "bakery",
+        "cottage",
+        "packaged"
+      ],
+      "places": [
+        "chicago",
+        "suburb",
+        "unincorporated",
+        "evanston",
+        "skokie",
+        "oakpark",
+        "stickney"
+      ],
+      "find": null,
+      "checkable": false,
+      "variants": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "idea",
+      "type": "idea",
+      "short": "Idea",
+      "title": "What food business do you have in mind?",
+      "help": "Say it however you like. Include what you want to sell and what you want out of it."
+    },
+    {
+      "id": "goal",
+      "type": "choice",
+      "short": "Goal",
+      "title": "What should this business do for you?",
+      "help": "This decides how big it needs to be.",
+      "options": [
+        {
+          "id": "replace",
+          "label": "Replace my current salary",
+          "hint": "This becomes my full-time living"
+        },
+        {
+          "id": "side",
+          "label": "Earn extra income",
+          "hint": "I'll keep my job for now"
+        },
+        {
+          "id": "unsure",
+          "label": "I'm not sure yet",
+          "hint": "Skip the income math"
+        }
+      ]
+    },
+    {
+      "id": "income",
+      "type": "money",
+      "short": "Income",
+      "title": "How much do you need it to pay you each year?",
+      "help": "Use the amount before taxes. If you're replacing a salary, remember that you'd also cover your own health insurance and retirement.",
+      "when": {
+        "goal": [
+          "replace",
+          "side"
+        ]
+      }
+    },
+    {
+      "id": "business",
+      "type": "choice",
+      "short": "How you'll sell",
+      "title": "How will customers get your food?",
+      "help": "This is the biggest decision. It sets your licenses, your costs and how fast you can open.",
+      "options": [
+        {
+          "id": "restaurant",
+          "label": "They come to my restaurant or cafe",
+          "hint": "Eat in or pick up"
+        },
+        {
+          "id": "truck",
+          "label": "From my food truck",
+          "hint": "I go where the customers are"
+        },
+        {
+          "id": "caterer",
+          "label": "I cook for their events",
+          "hint": "Catering, private parties, offices"
+        },
+        {
+          "id": "bakery",
+          "label": "They come to my bakery",
+          "hint": "A storefront with a commercial kitchen"
+        },
+        {
+          "id": "cottage",
+          "label": "Straight from my home kitchen",
+          "hint": "Online, pickup, delivery or farmers markets"
+        },
+        {
+          "id": "packaged",
+          "label": "In stores or restaurants",
+          "hint": "I make a packaged product and others sell it"
+        }
+      ]
+    },
+    {
+      "id": "homefood",
+      "type": "choice",
+      "short": "Home kitchen",
+      "title": "Does your food include any of these?",
+      "help": "Illinois bans some foods from home kitchens: meat, poultry, fish or shellfish; cheesecake, custard, cream, pumpkin or sweet potato pie; alcohol or kombucha; sprouts; cut melon; or dairy and eggs outside of baked goods, candy, frosting or dry noodles. This is the short version.",
+      "link": {
+        "label": "Read the full list",
+        "url": "https://extension.illinois.edu/cottage-food/prohibited-foods"
+      },
+      "when": {
+        "business": [
+          "cottage"
+        ]
+      },
+      "options": [
+        {
+          "id": "no",
+          "label": "No, none of these",
+          "hint": ""
+        },
+        {
+          "id": "yes",
+          "label": "Yes, at least one",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "type": "choice",
+      "short": "Place",
+      "title": "Where will you make the food?",
+      "help": "Each area has its own offices and fees. Unincorporated means the address isn't inside any city or village.",
+      "options": [
+        {
+          "id": "chicago",
+          "label": "City of Chicago",
+          "hint": ""
+        },
+        {
+          "id": "suburb",
+          "label": "A suburb not listed here",
+          "hint": ""
+        },
+        {
+          "id": "evanston",
+          "label": "Evanston",
+          "hint": ""
+        },
+        {
+          "id": "skokie",
+          "label": "Skokie",
+          "hint": ""
+        },
+        {
+          "id": "oakpark",
+          "label": "Oak Park",
+          "hint": ""
+        },
+        {
+          "id": "stickney",
+          "label": "Stickney Township",
+          "hint": ""
+        },
+        {
+          "id": "unincorporated",
+          "label": "Unincorporated Cook County",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "type": "choice",
+      "short": "Kitchen",
+      "title": "Will you rent a shared kitchen or run your own?",
+      "help": "Sharing costs far less to start. Your own space gives you full control of hours and equipment.",
+      "when": {
+        "business": [
+          "caterer",
+          "packaged"
+        ]
+      },
+      "options": [
+        {
+          "id": "shared",
+          "label": "Rent time in a shared kitchen",
+          "hint": ""
+        },
+        {
+          "id": "own",
+          "label": "Run my own kitchen",
+          "hint": ""
+        },
+        {
+          "id": "unsure",
+          "label": "I'm not sure yet",
+          "hint": "We'll show the full range"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "type": "choice",
+      "short": "On the truck",
+      "title": "Will you cook on the truck?",
+      "help": "Cooking on board needs a different license from selling food that was made and wrapped elsewhere.",
+      "when": {
+        "business": [
+          "truck"
+        ],
+        "place": [
+          "chicago"
+        ]
+      },
+      "options": [
+        {
+          "id": "yes",
+          "label": "Yes, I'll cook on board",
+          "hint": ""
+        },
+        {
+          "id": "no",
+          "label": "No, everything comes pre-wrapped",
+          "hint": ""
+        },
+        {
+          "id": "unsure",
+          "label": "I'm not sure yet",
+          "hint": "We'll show the full range"
+        }
+      ]
+    },
+    {
+      "id": "gas",
+      "type": "choice",
+      "short": "Truck equipment",
+      "title": "Will the truck have a generator, gas or a fire suppression system?",
+      "help": "Any of these, or a type II exhaust hood, means you need a Fire Safety Permit.",
+      "when": {
+        "business": [
+          "truck"
+        ],
+        "place": [
+          "chicago"
+        ]
+      },
+      "options": [
+        {
+          "id": "yes",
+          "label": "Yes, at least one",
+          "hint": ""
+        },
+        {
+          "id": "no",
+          "label": "No, none of them",
+          "hint": ""
+        },
+        {
+          "id": "unsure",
+          "label": "I'm not sure yet",
+          "hint": "We'll show the full range"
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "type": "choice",
+      "short": "Size",
+      "title": "How big is the space?",
+      "help": "Chicago sets this license fee by square footage.",
+      "when": {
+        "business": [
+          "restaurant",
+          "bakery"
+        ],
+        "place": [
+          "chicago"
+        ]
+      },
+      "options": [
+        {
+          "id": "s1",
+          "label": "Up to 1,000 sq ft",
+          "hint": "A small counter or takeout spot"
+        },
+        {
+          "id": "s2",
+          "label": "1,001 to 2,500 sq ft",
+          "hint": ""
+        },
+        {
+          "id": "s3",
+          "label": "2,501 to 4,500 sq ft",
+          "hint": ""
+        },
+        {
+          "id": "s4",
+          "label": "4,501 to 10,000 sq ft",
+          "hint": ""
+        },
+        {
+          "id": "s5",
+          "label": "Over 10,000 sq ft",
+          "hint": ""
+        },
+        {
+          "id": "unsure",
+          "label": "I'm not sure yet",
+          "hint": "We'll show the full range"
+        }
+      ]
+    },
+    {
+      "id": "entity",
+      "type": "choice",
+      "short": "Structure",
+      "title": "How do you want to set up the business?",
+      "help": "An LLC separates your personal money from the business. A sole proprietorship is simpler, but you are personally responsible for its debts.",
+      "options": [
+        {
+          "id": "llc",
+          "label": "Form an LLC",
+          "hint": "$150 state filing"
+        },
+        {
+          "id": "sole",
+          "label": "Operate as a sole proprietor",
+          "hint": "No state filing"
+        },
+        {
+          "id": "unsure",
+          "label": "I'm not sure yet",
+          "hint": "A free advisor can help you choose"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "type": "numbers",
+      "short": "Numbers",
+      "title": "Let's see what it takes to pay you that",
+      "help": "Rough guesses are fine. You can change them at any time.",
+      "when": {
+        "goal": [
+          "replace",
+          "side"
+        ]
+      }
+    }
+  ]
+}
