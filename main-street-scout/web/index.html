@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Scout | Deviate</title>
+<meta name="description" content="Food Scout by Deviate: from food business idea to opening day in Cook County, Illinois.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍳</text></svg>">
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<style>
+  :root {
+    --ink: #1f1d1a; --muted: #6b655c; --line: #e6e0d6; --paper: #fbf8f3; --card: #ffffff;
+    --accent: #c2410c; --accent-dark: #9a3412; --accent-soft: #fff1e8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  .brand { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-size: 44px; line-height: 1.1; margin: 6px 0 10px; letter-spacing: -.02em; }
+  .lede { color: var(--muted); margin: 0 0 28px; font-size: 17px; }
+  form { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+  label { display: block; font-weight: 600; font-size: 14px; margin: 0 0 6px; }
+  .field { margin-bottom: 18px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 600px) { .row { grid-template-columns: 1fr; } h1 { font-size: 36px; } }
+  input[type=text], select { width: 100%; padding: 11px 12px; font: inherit; border: 1px solid var(--line);
+    border-radius: 10px; background: #fff; color: var(--ink); }
+  input[type=text]:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  .choices { display: flex; flex-wrap: wrap; gap: 8px; }
+  .choices label { font-weight: 500; margin: 0; display: flex; align-items: center; gap: 6px; padding: 8px 12px;
+    border: 1px solid var(--line); border-radius: 999px; cursor: pointer; background: #fff; }
+  .choices input { accent-color: var(--accent); margin: 0; }
+  button { font: inherit; font-weight: 600; cursor: pointer; border: 0; border-radius: 10px; padding: 12px 20px; }
+  .primary { background: var(--accent); color: #fff; width: 100%; font-size: 17px; }
+  .primary:hover { background: var(--accent-dark); }
+  .primary:disabled { opacity: .6; cursor: wait; }
+  .secondary { background: var(--accent-soft); color: var(--accent-dark); }
+  #status { margin-top: 20px; padding: 16px 18px; border-radius: 12px; background: var(--accent-soft); display: none; }
+  #status.error { background: #fde8e8; color: #8a1c1c; }
+  .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid var(--accent); border-right-color: transparent;
+    border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -2px; margin-right: 8px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #brief { display: none; margin-top: 36px; }
+  #brief h2 { font-size: 30px; margin: 0; }
+  .subtitle { color: var(--muted); margin: 4px 0 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; margin-bottom: 16px; }
+  .card.actions { border: 2px solid var(--accent); }
+  .card h3 { margin: 0 0 8px; font-size: 20px; }
+  .card ul, .card ol { padding-left: 22px; }
+  .card a { color: var(--accent-dark); }
+  details { margin-top: 10px; font-size: 14px; color: var(--muted); }
+  details summary { cursor: pointer; }
+  .foot { color: var(--muted); font-size: 13px; margin-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Deviate: Do Something Different</div>
+  <h1>Food Scout</h1>
+  <p class="lede">From food business idea to opening day in Cook County. One page on your local market,
+    how to find customers, where to cook, money you may qualify for, and the licenses and health
+    inspection you need. Every claim links to its public source.</p>
+
+  <form id="scout-form">
+    <div class="field">
+      <label for="name">Business name</label>
+      <input type="text" id="name" maxlength="80" placeholder="La Esquina Tacos" required>
+    </div>
+    <div class="field">
+      <label for="kind">Type of food business</label>
+      <select id="kind">
+        <option>Restaurant or cafe</option>
+        <option>Food truck</option>
+        <option>Caterer</option>
+        <option>Bakery</option>
+        <option>Home-based cottage food seller</option>
+        <option>Packaged food maker</option>
+      </select>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label>Where</label>
+        <div class="choices">
+          <label><input type="radio" name="where" value="City of Chicago" checked> City of Chicago</label>
+          <label><input type="radio" name="where" value="Suburban Cook County"> Suburban Cook County</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="area">Neighborhood or town</label>
+        <input type="text" id="area" maxlength="60" placeholder="Pilsen, or Evanston" required>
+      </div>
+    </div>
+    <div class="field">
+      <label>Stage</label>
+      <div class="choices">
+        <label><input type="radio" name="stage" value="Planning to open" checked> Planning to open</label>
+        <label><input type="radio" name="stage" value="Already open"> Already open</label>
+      </div>
+    </div>
+    <button type="submit" class="primary" id="go">Build my brief</button>
+  </form>
+
+  <div id="status" role="status" aria-live="polite"></div>
+
+  <section id="brief" aria-live="polite">
+    <h2 id="b-name"></h2>
+    <p class="subtitle" id="b-sub"></p>
+    <div class="card actions"><h3>Three actions for this week</h3><div id="b-actions"></div></div>
+    <div id="b-sections"></div>
+    <button type="button" class="secondary" id="download">Download brief</button>
+    <p class="foot">Built from public web sources found by live search. Verify before acting; not legal or financial advice.</p>
+  </section>
+</main>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  DOMPurify.addHook("afterSanitizeAttributes", (node) => {
+    if (node.tagName === "A") { node.setAttribute("target", "_blank"); node.setAttribute("rel", "noopener noreferrer"); }
+  });
+  const md = (text) => DOMPurify.sanitize(marked.parse(text || ""));
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const steps = [
+    "Searching for nearby food competitors and their reviews",
+    "Checking upcoming food events, markets and festivals",
+    "Finding shared kitchens, commissaries and incubators",
+    "Looking up grants and loans for food businesses",
+    "Reading the license and health inspection rules",
+    "Writing each section with a source link after every claim",
+    "Writing your three actions for this week",
+  ];
+  let markdown = "", fileName = "Food-Scout-brief.md", ticker = null;
+
+  function showStatus(html, isError) {
+    const s = $("status");
+    s.className = isError ? "error" : "";
+    s.innerHTML = html;
+    s.style.display = "block";
+  }
+
+  $("scout-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const body = {
+      name: $("name").value.trim(),
+      kind: $("kind").value,
+      where: document.querySelector("input[name=where]:checked").value,
+      area: $("area").value.trim(),
+      stage: document.querySelector("input[name=stage]:checked").value,
+    };
+    if (!body.name || !body.area) { showStatus("Please fill in the business name and the neighborhood or town.", true); return; }
+    $("go").disabled = true; $("go").textContent = "Scouting the food scene...";
+    $("brief").style.display = "none";
+    let i = 0;
+    showStatus('<span class="spinner"></span>' + steps[0]);
+    ticker = setInterval(() => { i = Math.min(i + 1, steps.length - 1); showStatus('<span class="spinner"></span>' + steps[i]); }, 4000);
+    try {
+      const res = await fetch("/api/brief", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      const data = await res.json().catch(() => ({ error: "The brief could not be built. Please try again in a moment." }));
+      if (!res.ok || data.error) throw new Error(data.error || "The brief could not be built. Please try again in a moment.");
+      render(data);
+      $("status").style.display = "none";
+    } catch (err) {
+      showStatus(esc(err.message || "Something went wrong. Please try again."), true);
+    } finally {
+      clearInterval(ticker);
+      $("go").disabled = false; $("go").textContent = "Build my brief";
+    }
+  });
+
+  function render(d) {
+    $("b-name").textContent = d.name;
+    $("b-sub").textContent = d.subtitle;
+    $("b-actions").innerHTML = md(d.actions);
+    $("b-sections").innerHTML = d.sections.map((s, n) => {
+      const src = s.sources.length
+        ? `<details><summary>Sources searched (${s.sources.length})</summary><ul>${s.sources.map((r) =>
+            `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title || r.url)}</a></li>`).join("")}</ul></details>`
+        : "";
+      return `<div class="card"><h3>${n + 1}. ${esc(s.title)}</h3>${md(s.text)}${src}</div>`;
+    }).join("");
+    markdown = d.markdown;
+    fileName = "Food-Scout-" + (d.name.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "") || "brief") + ".md";
+    $("brief").style.display = "block";
+    $("brief").scrollIntoView({ behavior: "smooth" });
+  }
+
+  $("download").addEventListener("click", () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([markdown], { type: "text/markdown" }));
+    a.download = fileName;
+    a.click();
+  });
+</script>
+</body>
+</html>

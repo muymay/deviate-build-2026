@@ -1,40 +1,70 @@
-# Main Street Scout
+# Food Scout by Deviate
 
-A one-page brief that helps Chicago small business owners compete locally. An owner enters a business name, a type of business, a neighborhood, and whether the business is already open or still being planned. In about 40 seconds, Main Street Scout searches the live web and returns a brief with every claim linked to its public source.
+**Deviate: Do Something Different.** Food Scout walks anyone in Cook County, Illinois from a food business idea to opening day. The owner enters a business name, picks one of six food business types, says whether it is in the City of Chicago or a suburban Cook County town, names the neighborhood or town, and says whether the business is open yet. In about 20 seconds, Food Scout searches the live web and returns a one-page brief with every claim linked to its public source.
 
-Built for the "Main Street" hackathon theme: help local businesses compete locally.
+Built for the "Main Street" track of the Claude plus Tavily Build Day, 2026-12-12.
+
+**Live site:** https://deviate-food-scout.vercel.app
+
+## Food business types
+
+Restaurant or cafe, food truck, caterer, bakery, home-based cottage food seller, and packaged food maker. Each type has its own license searches, for example the Chicago mobile food license for trucks, cottage food registration for home sellers, and the wholesale food license for packaged food.
 
 ## What the brief covers
 
-1. **Knowing the local market.** Nearby competitors, what customers praise, what they complain about, and the gap a new or existing business could fill.
-2. **Finding customers.** Upcoming neighborhood events, openings and news to ride, plus the chambers, associations and markets where owners can reach customers.
-3. **Money on the table.** City of Chicago, Cook County and State of Illinois grants, loans and programs, with who qualifies and the deadline when the source lists one.
-4. **Staying compliant.** Licenses, permits, inspections, renewals and filing deadlines, with the office that handles each. For businesses still being planned, this becomes "Opening and staying compliant" and lists the steps in the order to tackle them.
-5. **Three actions for this week.** Each action names the finding it comes from and carries that finding's source link.
+1. **Three actions for this week.** Each action names the finding it comes from and carries that finding's source link.
+2. **Knowing the local market.** Nearby food competitors, what customers praise, what they complain about, and the gap the business could fill.
+3. **Finding customers.** Upcoming food events, farmers markets, festivals, openings and local groups where the owner can reach customers.
+4. **Where to cook.** Shared commercial kitchens, commissaries and food business incubators, with costs and application steps when the sources list them.
+5. **Money on the table.** City of Chicago, Cook County, State of Illinois and nonprofit grants and loans, with who qualifies and the deadline when the source lists one.
+6. **Licenses and health inspection.** In Chicago: the retail food establishment license, the health inspection by the Chicago Department of Public Health, and the Food Service Sanitation Manager Certificate. In the suburbs: the town's business license and the Cook County Department of Public Health (or the town's own health department where the sources show one, such as Evanston). For a business still being planned, the steps come in the order to tackle them.
 
 The brief downloads as a Markdown file (plain text with simple formatting that opens in any text editor).
 
 ## How it works
 
 1. The owner fills in the form.
-2. For each of the four research sections, the app runs two targeted web searches through Tavily, a search service built for AI tools. Searches for programs and rules favor official government sites (chicago.gov, cookcountyil.gov, illinois.gov, sba.gov).
+2. For each of the five research sections, the engine runs two or three targeted web searches through Tavily, a search service built for AI tools. Searches for programs and rules favor official government sites (chicago.gov, cookcountyil.gov, cookcountypublichealth.org, illinois.gov, sba.gov).
 3. Claude (model `claude-sonnet-5-5`) writes each section using only the search results it was given, and cites a link after every claim. It is told to leave out anything the sources do not support.
-4. The four sections run at the same time. A final Claude call turns them into three actions for this week.
+4. The five sections run at the same time. A final Claude call turns them into three actions for this week.
 5. If one section fails, the rest of the brief still appears, with a short notice in the failed section.
 
 ## Files
 
 | File | Purpose |
 |---|---|
-| `app.py` | The web page: the form, loading messages, the brief, and the Download button (built with Streamlit) |
-| `scout.py` | The engine: searches, Claude calls, and the downloadable version of the brief |
-| `requirements.txt` | The four Python packages the app needs |
-| `.env` | Private settings: the Tavily key. Kept out of the project's saved history. |
-| `.env.example` | A blank copy of `.env` showing which settings are expected |
+| `scout.py` | The engine: the food business types, the searches, the Claude calls, and the downloadable version of the brief |
+| `app.py` | The quick local page for demos, built with Streamlit (a Python tool that turns a script into a web page) |
+| `web/index.html` | A plain web page version of the form and the brief, for putting Food Scout online |
+| `web/api/brief.py` | A small program that runs on the web host: it takes the five form answers and sends back the finished brief |
+| `web/deploy.sh` | Copies the engine next to that program and publishes the web version to Vercel (a free web hosting service) |
+| `requirements.txt` | The Python packages the local page needs |
+| `.env.example` | A blank copy of the private settings file, showing which keys are expected |
 
-## Run it
+## For teammates and their agents: using the engine
 
-These commands go in the Terminal app, from inside the project folder.
+Everything runs through one call in `scout.py`:
+
+```python
+import scout
+brief = scout.build_brief(name, kind, where, area, stage)
+```
+
+- `name`: the business name, for example "La Esquina Tacos".
+- `kind`: one of the six names in `scout.FOOD_TYPES`, for example "Food truck".
+- `where`: `scout.CHICAGO` ("City of Chicago") or `scout.SUBURB` ("Suburban Cook County").
+- `area`: the neighborhood or town, for example "Pilsen" or "Evanston".
+- `stage`: "Planning to open" or "Already open".
+
+It returns `{"actions": text, "sections": [{"title", "text", "sources": [{"title", "url", "content"}]}]}`, where every text is Markdown with source links. `scout.to_markdown(name, kind, where, area, stage, brief)` turns it into the downloadable file.
+
+A website in any language can use the web version instead: send the same five answers as JSON (a standard text format for data) to `/api/brief` and the brief comes back as JSON with `name`, `subtitle`, `actions`, `sections` and `markdown`.
+
+The engine needs two keys, kept only in private settings and never in code: `TAVILY_API_KEY` and `ANTHROPIC_API_KEY`.
+
+## Run it on your own computer
+
+These commands go in the Terminal app, from inside this folder.
 
 One-time setup creates a private Python environment for this project and installs its packages:
 
@@ -42,17 +72,33 @@ One-time setup creates a private Python environment for this project and install
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
-Next, copy `.env.example` to `.env` and paste your Tavily key after `TAVILY_API_KEY=`. Claude signs in through your Anthropic Console login. To use an Anthropic API key instead, paste it after `ANTHROPIC_API_KEY=`.
+Next, copy `.env.example` to `.env` and paste your Tavily key after `TAVILY_API_KEY=` and your Anthropic key after `ANTHROPIC_API_KEY=`.
 
-Then start the app, which opens at http://localhost:8501:
+Then start the page, which opens at http://localhost:8501:
 
 ```bash
 .venv/bin/streamlit run app.py
 ```
 
+## Put it online
+
+From the `web` folder, with the Vercel command line tool installed and signed in, add the two keys as private settings once, then publish:
+
+```bash
+vercel env add TAVILY_API_KEY production
+```
+
+```bash
+vercel env add ANTHROPIC_API_KEY production
+```
+
+```bash
+./deploy.sh
+```
+
 ## Limits
 
-- The brief is only as good as what the live search finds that day. Verify key facts, especially deadlines and amounts, before acting.
+- The brief is only as good as what the live search finds that day. Verify key facts, especially deadlines, fees and amounts, before acting.
 - It is general guidance, not legal, tax or financial advice.
 - It uses public web data only. It stores nothing about the businesses that are searched.
-- Each brief costs a few cents in search and Claude usage.
+- Each brief costs a few cents in search and Claude usage, paid by whoever owns the keys.

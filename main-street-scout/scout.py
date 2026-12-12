@@ -84,7 +84,8 @@ SYSTEM = (
     "Use ONLY the numbered sources provided. After every claim, cite its source as a markdown "
     "link, e.g. ([Chicago Reader](https://...)). If the sources do not support a claim, leave it "
     "out; never invent names, dates, amounts or deadlines. Skip past events. Be specific and "
-    "plain-spoken. Use short markdown bullets under bold sub-labels. No section heading; it is "
+    "plain-spoken. Write without contractions, em dashes or curly quotes. Use short markdown "
+    "bullets under bold sub-labels. No section heading; it is "
     "added for you. Keep the section under 250 words."
 )
 
