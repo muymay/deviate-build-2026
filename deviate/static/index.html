@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Deviate: open a food business in Cook County</title>
+<style>
+:root { --bg:#fff; --ink:#1c2321; --soft:#5a6662; --line:#d5dcd9; --tint:#eef4f1; --accent:#0b6b4f; --on:#fff; --warn:#8a4b00; color-scheme:light dark; }
+@media (prefers-color-scheme:dark) { :root { --bg:#141a18; --ink:#e8eeeb; --soft:#a3b0ab; --line:#34403b; --tint:#1d2623; --accent:#6fd0ad; --on:#0c1512; --warn:#f0b768; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; }
+main, header { max-width:760px; margin:0 auto; padding:0 20px; }
+header { padding-top:28px; font-weight:700; font-size:20px; }
+h1 { font-size:clamp(30px,6vw,44px); line-height:1.12; letter-spacing:-.02em; margin:36px 0 12px; text-wrap:balance; }
+h2 { font-size:22px; margin:40px 0 4px; }
+p { margin:0 0 12px; max-width:62ch; }
+a { color:var(--accent); overflow-wrap:anywhere; }
+.soft { color:var(--soft); }
+small, .small { font-size:15px; }
+button, select, input { font:inherit; color:inherit; }
+:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+.btn { background:var(--accent); color:var(--on); border:0; border-radius:8px; padding:11px 20px; font-weight:600; cursor:pointer; }
+.btn.alt { background:none; color:var(--accent); border:1px solid var(--accent); padding:7px 14px; font-size:15px; }
+.btn:disabled { opacity:.6; cursor:wait; }
+fieldset { border:0; padding:0; margin:28px 0; }
+legend, .label { font-weight:600; margin-bottom:10px; display:block; padding:0; }
+.choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:10px; }
+.choice { border:1px solid var(--line); border-radius:8px; padding:12px 14px; display:flex; gap:12px; cursor:pointer; align-items:baseline; }
+.choice:has(:checked) { border-color:var(--accent); background:var(--tint); }
+.choice span span { display:block; font-size:15px; color:var(--soft); }
+input[type=radio], input[type=checkbox] { accent-color:var(--accent); width:18px; height:18px; flex:none; }
+select, input[type=text] { width:100%; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:11px 12px; min-width:0; }
+.summary { background:var(--tint); border-radius:8px; padding:18px 20px; margin:20px 0; }
+.summary strong { font-size:24px; font-variant-numeric:tabular-nums; }
+.step { border-bottom:1px solid var(--line); display:grid; grid-template-columns:auto 1fr; gap:0 12px; align-items:start; }
+.step > input { margin-top:19px; }
+summary { list-style:none; cursor:pointer; padding:15px 0; display:flex; flex-wrap:wrap; gap:2px 16px; justify-content:space-between; }
+summary::-webkit-details-marker { display:none; }
+summary b { font-weight:600; }
+summary .price { color:var(--soft); font-size:15px; }
+.done summary b { text-decoration:line-through; color:var(--soft); }
+.body { padding:0 0 22px; }
+dl { display:grid; grid-template-columns:110px 1fr; gap:8px 14px; margin:0 0 14px; }
+dt { color:var(--soft); } dd { margin:0; min-width:0; }
+ul { margin:0; padding-left:20px; }
+.row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.row input { flex:1 1 180px; }
+.out { margin-top:12px; } .out:empty { display:none; }
+.warn { color:var(--warn); font-weight:600; } .ok { color:var(--accent); font-weight:600; }
+.ask { margin:48px 0; } .answer { white-space:pre-line; }
+footer { border-top:1px solid var(--line); padding:20px 0 48px; }
+h1:focus { outline:none; }
+[hidden] { display:none !important; }
+@media (max-width:480px) { dl { grid-template-columns:1fr; gap:0; } dd { margin-bottom:10px; } }
+@media print { .btn, .ask, .row, header { display:none !important; } }
+</style>
+</head>
+<body>
+<header>Deviate</header>
+<main>
+  <section id="start">
+    <h1>Open a food business in Cook County, one step at a time</h1>
+    <p>Answer two questions. You get every step to opening day, with the office, the fee, the form and people nearby who can help. It's free.</p>
+    <form id="form">
+      <fieldset><legend>What do you want to open?</legend><div class="choices" id="businesses"></div></fieldset>
+      <label class="label" for="place">Where will you make the food?</label>
+      <select id="place" required></select>
+      <p class="small soft" style="margin-top:8px">Unincorporated means your address isn't inside any city or village.</p>
+      <p style="margin-top:22px"><button class="btn">Show my steps</button></p>
+    </form>
+  </section>
+
+  <section id="plan" hidden>
+    <h1 id="title" tabindex="-1"></h1>
+    <div class="summary" id="total"></div>
+    <div class="row"><button class="btn alt" id="back">Change my answers</button><button class="btn alt" id="print">Print</button></div>
+    <div id="steps"></div>
+    <section class="ask">
+      <h2>Ask a question</h2>
+      <p class="soft">We search official city, county and state sites for the answer.</p>
+      <form id="ask" class="row"><input type="text" id="question" maxlength="500" minlength="3" required aria-label="Your question" placeholder="Can I sell cheesecake from home?"><button class="btn">Ask</button></form>
+      <div class="out" id="answer" aria-live="polite"></div>
+    </section>
+  </section>
+  <footer class="small soft">Deviate is a guide, not legal advice, and isn't run by any government. Confirm fees with the office before you pay.</footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+// Build DOM nodes with text only, so nothing from the web or the model is treated as HTML.
+function el(tag, props = {}, ...kids) {
+  const n = Object.assign(document.createElement(tag), props);
+  n.append(...kids.filter(k => k != null && k !== ""));
+  return n;
+}
+function link(text, url) {
+  if (!/^(https?:|mailto:)/.test(url || "")) return document.createTextNode(text);
+  return el("a", { href: url, target: "_blank", rel: "noopener" }, text);
+}
+async function api(url, body) {
+  const r = await fetch(url, body && { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  if (!r.ok) {
+    const e = await r.json().catch(() => ({}));
+    throw new Error(typeof e.detail === "string" ? e.detail : "That didn't work. Try again in a minute.");
+  }
+  return r.json();
+}
+async function busy(btn, out, label, work) {
+  const old = btn.textContent;
+  btn.disabled = true; btn.textContent = label; out.replaceChildren();
+  try { out.replaceChildren(...[await work()].flat()); }
+  catch (e) { out.replaceChildren(el("p", { className: "warn" }, e.message)); }
+  btn.disabled = false; btn.textContent = old;
+}
+const money = n => "$" + n.toLocaleString("en-US");
+const provider = p => el("li", {}, link(p.name, p.url), p.cost ? ` (${p.cost})` : "", ". " + p.what, p.phone ? `. ${p.phone}` : "");
+let opts, now;
+
+function choice(b, i) {
+  return el("label", { className: "choice" }, el("input", { type: "radio", name: "business", value: b.id, required: true }), el("span", {}, b.label, el("span", {}, b.hint)));
+}
+
+function stepView(s, done, save) {
+  const row = (k, ...v) => [el("dt", {}, k), el("dd", {}, ...v)];
+  const o = s.office, out = el("div", { className: "out" }), found = el("div", { className: "out" });
+  out.setAttribute("aria-live", "polite"); found.setAttribute("aria-live", "polite");
+  const dl = el("dl", {}, ...row("Office", link(o.name, o.url), ...[o.address, o.phone, o.email].filter(Boolean).flatMap(x => [el("br"), x])), ...row("Fee", s.fee.label));
+  if (s.form) dl.append(...row("Form", link(s.form.label, s.form.url)));
+  if (s.bring.length) dl.append(...row("Have ready", el("ul", {}, ...s.bring.map(b => el("li", {}, b)))));
+  if (s.help.length) dl.append(...row("Local help", el("ul", {}, ...s.help.map(provider))));
+  if (s.sources.length) dl.append(...row("Source", ...s.sources.flatMap((x, i) => [i ? ", " : "", link(x.label, x.url)])));
+  const body = el("div", { className: "body" }, el("p", {}, s.why), s.tip && el("p", {}, s.tip), dl);
+
+  if (s.checkable) {
+    const b = el("button", { className: "btn alt", type: "button" }, "Check this fee now");
+    b.onclick = () => busy(b, out, "Reading the official page…", async () => {
+      const r = await api("/api/check/" + s.id, {});
+      const [text, cls] = { confirmed: ["Fee confirmed today", "ok"], changed: ["This fee may have changed", "warn"], unclear: ["Could not confirm this fee", "warn"] }[r.status];
+      return [el("p", { className: cls }, text), el("p", {}, r.note), r.quote && el("p", { className: "soft" }, `The page says: “${r.quote}”`)].filter(Boolean);
+    });
+    body.append(el("div", { className: "row" }, b), out);
+  }
+  if (s.find) {
+    const area = el("input", { type: "text", maxLength: 60, minLength: 2, required: true, placeholder: "Neighborhood, town or ZIP" });
+    area.setAttribute("aria-label", "Neighborhood, town or ZIP");
+    const b = el("button", { className: "btn alt" }, "Find help near me");
+    const f = el("form", { className: "row", style: "margin-top:14px" }, area, b);
+    f.onsubmit = e => { e.preventDefault(); busy(b, found, "Searching…", async () => {
+      const r = await api("/api/providers", { step_id: s.id, business: now.business, area: area.value });
+      if (!r.providers.length) return el("p", {}, "We didn't find a good match. Try a nearby town or a larger area.");
+      return [el("ul", {}, ...r.providers.map(provider)), el("p", { className: "small soft", style: "margin-top:8px" }, "Found by web search. We haven't vetted these providers.")];
+    }); };
+    body.append(f, found);
+  }
+  const box = el("input", { type: "checkbox", checked: done });
+  box.setAttribute("aria-label", "Done: " + s.title);
+  const wrap = el("div", { className: "step" + (done ? " done" : "") }, box, el("details", {}, el("summary", {}, el("b", {}, s.title), el("span", { className: "price" }, s.fee.label)), body));
+  box.onchange = () => { wrap.classList.toggle("done", box.checked); save(s.id, box.checked); };
+  return wrap;
+}
+
+async function show(business, place) {
+  const p = await api(`/api/plan?business=${encodeURIComponent(business)}&place=${encodeURIComponent(place)}`);
+  now = { business, place };
+  const key = `deviate:${business}:${place}`;
+  const done = new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+  const label = (list, id) => list.find(x => x.id === id).label;
+  $("title").textContent = `${label(opts.businesses, business)}: your ${p.steps.length} steps`;
+  const count = el("span");
+  const tally = () => count.textContent = `${p.steps.filter(s => done.has(s.id)).length} of ${p.steps.length} steps done.`;
+  const save = (id, on) => { on ? done.add(id) : done.delete(id); localStorage.setItem(key, JSON.stringify([...done])); tally(); };
+  tally();
+  const t = p.total, range = t.min === t.max ? money(t.min) : `${money(t.min)} to ${money(t.max)}`;
+  $("total").replaceChildren(
+    el("div", {}, "Government fees we could confirm: ", el("strong", {}, range)),
+    el("div", { className: "small soft" }, (t.unconfirmed.length ? `Not included, because the cost varies or isn't published: ${t.unconfirmed.map(x => x[0].toLowerCase() + x.slice(1)).join("; ")}. ` : "") + `Rent, equipment and insurance are extra. Place: ${label(opts.places, place)}. Last checked ${p.checked}.`),
+    el("div", { style: "margin-top:8px" }, count));
+  const nodes = []; let phase;
+  for (const s of p.steps) {
+    if (s.phase !== phase) nodes.push(el("h2", {}, phase = s.phase));
+    nodes.push(stepView(s, done.has(s.id), save));
+  }
+  $("steps").replaceChildren(...nodes);
+  $("answer").replaceChildren();
+  const next = [...$("steps").querySelectorAll(".step:not(.done) details")][0];
+  if (next) next.open = true;
+  $("start").hidden = true; $("plan").hidden = false;
+  history.replaceState(null, "", `#${business}/${place}`);
+  scrollTo(0, 0); $("title").focus({ preventScroll: true });
+}
+
+$("form").onsubmit = e => { e.preventDefault(); show(new FormData(e.target).get("business"), $("place").value).catch(err => alert(err.message)); };
+$("back").onclick = () => { $("plan").hidden = true; $("start").hidden = false; history.replaceState(null, "", location.pathname); scrollTo(0, 0); };
+$("print").onclick = () => { $("steps").querySelectorAll("details").forEach(d => d.open = true); print(); };
+$("ask").onsubmit = e => { e.preventDefault(); busy(e.target.querySelector("button"), $("answer"), "Searching…", async () => {
+  const r = await api("/api/ask", { question: $("question").value, ...now });
+  return [el("p", { className: "answer" }, r.answer), r.sources.length && el("ul", { className: "small" }, ...r.sources.map(u => el("li", {}, link(u, u))))].filter(Boolean);
+}); };
+
+api("/api/options").then(o => {
+  opts = o;
+  $("businesses").append(...o.businesses.map(choice));
+  $("place").append(...o.places.map(p => el("option", { value: p.id }, p.label)));
+  const [b, p] = location.hash.slice(1).split("/");
+  if (o.businesses.some(x => x.id === b) && o.places.some(x => x.id === p)) show(b, p);
+});
+</script>
+</body>
+</html>
