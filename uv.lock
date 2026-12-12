@@ -3328,7 +3328,7 @@ wheels = [
 ]
 
 [[package]]
-name = "tavily-agent-starter"
+name = "deviate-build-2026"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

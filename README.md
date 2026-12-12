@@ -1,4 +1,4 @@
-# Tavily Agent Starter
+# deviate-build-2026
 
 A minimal starter repo for building AI agents with live web access via [Tavily](https://tavily.com).
 
@@ -14,8 +14,8 @@ You need two keys and [uv](https://docs.astral.sh/uv/).
 4. **Clone and install:**
 
    ```bash
-   git clone https://github.com/lakshyaag-tavily/tavily-hackathon-starter
-   cd tavily-hackathon-starter
+   git clone https://github.com/raa573/deviate-build-2026
+   cd deviate-build-2026
    uv sync
    cp .env.example .env    # paste both keys
    ```
