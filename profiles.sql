@@ -3,9 +3,10 @@
 -- can show providers that fit that profile. Providers pay to appear; founders
 -- pay nothing. Owners read and write only their own profile. Signed-in users
 -- can read providers; only the team writes them in the table editor.
--- Run this once in the Supabase SQL Editor after schema.sql. Leaves providers empty.
+-- Run this in the Supabase SQL Editor after schema.sql. Safe to run again if
+-- business_profiles already exists. Leaves providers empty.
 
-create table public.business_profiles (
+create table if not exists public.business_profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   name text not null,
   food_type text not null,
@@ -43,26 +44,56 @@ grant select, insert, update, delete on table public.business_profiles to servic
 
 alter table public.business_profiles enable row level security;
 
-create policy "business_profiles_select_own"
-  on public.business_profiles
-  for select
-  to authenticated
-  using ((select auth.uid()) = id);
+do $$
+begin
+  if not exists (
+    select 1 from pg_policies
+    where schemaname = 'public'
+      and tablename = 'business_profiles'
+      and policyname = 'business_profiles_select_own'
+  ) then
+    create policy "business_profiles_select_own"
+      on public.business_profiles
+      for select
+      to authenticated
+      using ((select auth.uid()) = id);
+  end if;
+end $$;
 
-create policy "business_profiles_insert_own"
-  on public.business_profiles
-  for insert
-  to authenticated
-  with check ((select auth.uid()) = id);
+do $$
+begin
+  if not exists (
+    select 1 from pg_policies
+    where schemaname = 'public'
+      and tablename = 'business_profiles'
+      and policyname = 'business_profiles_insert_own'
+  ) then
+    create policy "business_profiles_insert_own"
+      on public.business_profiles
+      for insert
+      to authenticated
+      with check ((select auth.uid()) = id);
+  end if;
+end $$;
 
-create policy "business_profiles_update_own"
-  on public.business_profiles
-  for update
-  to authenticated
-  using ((select auth.uid()) = id)
-  with check ((select auth.uid()) = id);
+do $$
+begin
+  if not exists (
+    select 1 from pg_policies
+    where schemaname = 'public'
+      and tablename = 'business_profiles'
+      and policyname = 'business_profiles_update_own'
+  ) then
+    create policy "business_profiles_update_own"
+      on public.business_profiles
+      for update
+      to authenticated
+      using ((select auth.uid()) = id)
+      with check ((select auth.uid()) = id);
+  end if;
+end $$;
 
-create table public.providers (
+create table if not exists public.providers (
   id uuid primary key default gen_random_uuid(),
   name text not null,
   step text not null,
@@ -99,7 +130,7 @@ create table public.providers (
   )
 );
 
-create index providers_step_idx on public.providers (step);
+create index if not exists providers_step_idx on public.providers (step);
 
 revoke all on table public.providers from anon, authenticated;
 grant select on table public.providers to authenticated;
@@ -107,8 +138,18 @@ grant select, insert, update, delete on table public.providers to service_role;
 
 alter table public.providers enable row level security;
 
-create policy "providers_select_signed_in"
-  on public.providers
-  for select
-  to authenticated
-  using (true);
+do $$
+begin
+  if not exists (
+    select 1 from pg_policies
+    where schemaname = 'public'
+      and tablename = 'providers'
+      and policyname = 'providers_select_signed_in'
+  ) then
+    create policy "providers_select_signed_in"
+      on public.providers
+      for select
+      to authenticated
+      using (true);
+  end if;
+end $$;
